@@ -1,0 +1,12 @@
+{
+  "dataset_name": "Indian Daily Weather Dataset (8 Cities, 32k Records)",
+  "input_size": 17,
+  "architecture": "64-ReLU \u2192 32-ReLU \u2192 1",
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "loss_function": "BCEWithLogitsLoss",
+  "best_val_loss": 0.25828274268162993,
+  "epochs_trained": 32,
+  "total_parameters": 3265,
+  "decision_threshold": 0.36000000000000004
+}

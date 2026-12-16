@@ -1,0 +1,53 @@
+{
+  "dataset": "Indian Daily Weather Dataset (8 Major Cities)",
+  "cities": [
+    "Bengaluru",
+    "Bombay",
+    "Delhi",
+    "Hyderabad",
+    "Jaipur",
+    "Kanpur",
+    "Nagpur",
+    "Pune"
+  ],
+  "num_cols": [
+    "MinTemp",
+    "MaxTemp",
+    "Temp",
+    "Rainfall",
+    "Humidity",
+    "Pressure",
+    "WindSpeed",
+    "Sunshine",
+    "CloudCover",
+    "DewPoint",
+    "WindGustSpeed",
+    "Visibility",
+    "TempRange",
+    "WindDir_sin",
+    "WindDir_cos"
+  ],
+  "cat_cols": [
+    "city",
+    "RainToday"
+  ],
+  "feature_names": [
+    "MinTemp",
+    "MaxTemp",
+    "Temp",
+    "Rainfall",
+    "Humidity",
+    "Pressure",
+    "WindSpeed",
+    "Sunshine",
+    "CloudCover",
+    "DewPoint",
+    "WindGustSpeed",
+    "Visibility",
+    "TempRange",
+    "WindDir_sin",
+    "WindDir_cos",
+    "city",
+    "RainToday"
+  ]
+}
